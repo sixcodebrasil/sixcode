@@ -6,6 +6,9 @@ const nextConfig: NextConfig = {
     return [
       { source: "/prototipos/:slug", destination: "/prototipos/:slug/_pages/index.html" },
       { source: "/prototipos/:slug/:path*", destination: "/prototipos/:slug/_pages/:path*.html" },
+      // SixAtende: o sistema roda na VPS (pm2 sixatende) e aparece em www.sixcode.com.br/atende
+      { source: "/atende", destination: "https://sixatende.142-44-243-30.sslip.io/atende" },
+      { source: "/atende/:path*", destination: "https://sixatende.142-44-243-30.sslip.io/atende/:path*" },
     ];
   },
   images: {
